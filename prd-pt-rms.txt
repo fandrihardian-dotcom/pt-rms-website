@@ -1,0 +1,127 @@
+# Product Requirements Document (PRD)
+## Website Company Profile - PT Reka Multy Solution
+
+### Executive Summary
+Website company profile profesional untuk PT. Reka Multy Solution, perusahaan Industrial Supply & General Trading. Website akan menampilkan informasi perusahaan, produk-produk industrial, dan memfasilitasi komunikasi dengan calon klien.
+
+### Company Information
+- **Company Name:** PT. REKA MULTY SOLUTION (PT. RMS)
+- **Tagline:** Delivering Industrial Excellence Through Quality & Trust
+- **Industry:** Industrial Supply & General Trading
+- **Location:** Bekasi, Jawa Barat, Indonesia
+
+### Vision & Mission
+**Vision:** Menjadi perusahaan Industrial Supply & General Trading yang terpercaya, profesional, dan berorientasi pada kepuasan pelanggan dengan menyediakan produk dan solusi terbaik untuk dunia industri.
+
+**Mission:**
+1. Menyediakan produk industri berkualitas tinggi dan terpercaya
+2. Memberikan pelayanan cepat, responsif, dan profesional
+3. Membangun kemitraan jangka panjang berdasarkan kepercayaan dan integritas
+4. Menawarkan solusi yang memberikan nilai tambah kepada setiap pelanggan
+
+### Key Features
+
+#### 1. Homepage (Hero Section)   
+- Tagline utama perusahaan
+- Brief company introduction
+- CTA buttons: "Our Products" dan "Contact Us"
+- Modern, professional design dengan industrial theme
+
+#### 2. About Us Section
+- Company description
+- Vision and Mission
+- Company values (Quality, Trust, Professionalism, Customer Satisfaction)
+- Visual dengan industrial imagery
+
+#### 3. Products Section (6 Categories)
+- **Industrial Cutting Tools:** Alat potong berkualitas tinggi untuk machining dan manufacturing
+- **Industrial Chemical:** Produk kimia industri untuk produksi dan maintenance
+- **Pascal Products:** Produk Pascal untuk kebutuhan operasional industri
+- **M3RO Products:** Produk M3RO untuk efisiensi operasional
+- **Safety Fire System:** Solusi proteksi kebakaran dan sistem keselamatan
+- **General Industrial Supply:** Peralatan operasional dan tools pendukung
+
+#### 4. Contact Section
+- Multiple phone numbers:
+  - +62 812-9104-8787
+  - +62 813-8482-5555
+  - +62 813-1640-7120
+- Workshop Address: Perum PMI, Jl. Hiu Raya Blok DA No. 2 RT 06/RW 07 Karangraharja, Cikarang Utara Bekasi, Jawa Barat
+- Contact form untuk inquiries
+- Interactive map (optional)
+
+#### 5. Additional Features
+- Responsive design (mobile, tablet, desktop)
+- Smooth scrolling navigation
+- Product image galleries
+- WhatsApp integration untuk contact
+- Professional animations and transitions
+
+### Technical Stack
+- index.html
+- css
+- tailwindcss
+- java script
+
+
+### Design Guidelines
+- **Color Scheme:** navy blue & cyan
+  | Fungsi     | Warna     | Hex         |
+  | ---------- | --------- | ----------- |
+  | Primary    | Navy      | **#0F172A** |
+  | Secondary  | Blue      | **#2563EB** |
+  | Accent     | Cyan      | **#06B6D4** |
+  | Background | Off White | **#F8FAFC** |
+  | Card       | White     | **#FFFFFF** |
+  | Text       | Dark Gray | **#1E293B** |
+  | Border     | Gray      | **#CBD5E1** |
+- **Hero section gradient colour navy - blue - cyan
+- **Typography:** Professional, clean fonts, Heading: Plus Jakarta Sans Bold, Body: Inter Regular
+    | Elemen        |   Ukuran |
+    | ------------- | -------: |
+    | Hero Title    | 48–64 px |
+    | Hero Subtitle | 18–20 px |
+    | Section Title | 32–40 px |
+    | Card Title    | 20–24 px |
+    | Body          | 16–18 px |
+    | Button        |    16 px |
+
+- **Visual Style:** Modern, industrial, professional
+- **Imagery:** High-quality industrial photos, warehouse scenes, equipment close-ups
+- **Layout:** Clean, spacious with good whitespace
+
+### Pages Structure
+1. **Home** - Hero, brief about, featured products, CTA
+2. **About** - Full company info, vision, mission, values
+3. **service** -- tampilan navbar : service(dropdown) 1 page
+    service : 1. treading mesin & sparepart
+              2. jasa cnc machining     
+              3. repair & maintenance
+              4. fabrikasi & manufacthuring
+              5. engineering & konsultan
+3. **Products** - All 6 product categories with descriptions (dropdown) 1 page
+4. **Contact** - Contact form, address, phone numbers, map
+
+### Success Metrics
+- Professional appearance matching $20,000+ agency quality
+- Fast loading times
+- Mobile responsive
+- Clear call-to-actions
+- Easy navigation
+- Contact form functionality
+
+### MVP Scope (Phase 1 - Frontend Mock)
+- Homepage with hero section
+- About section with vision & mission
+- Products showcase (all 6 categories)
+- Contact section with form
+- Responsive navigation
+- Mock data implementation
+
+### Future Enhancements (Phase 2 - Backend)
+- Contact form backend integration
+- Product catalog management
+- Admin panel for content management
+- Client testimonials
+- Portfolio/projects showcase
+- Multi-language support (ID/EN)

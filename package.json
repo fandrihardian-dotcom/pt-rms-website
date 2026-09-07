@@ -1,0 +1,16 @@
+{
+  "name": "pt-rms-website",
+  "version": "1.0.0",
+  "description": "Company Profile Website - PT. Reka Multy Solution",
+  "scripts": {
+    "build": "npx tailwindcss -i ./src/input.css -o ./css/style.css --minify",
+    "watch": "npx tailwindcss -i ./src/input.css -o ./css/style.css --watch",
+    "dev": "npx tailwindcss -i ./src/input.css -o ./css/style.css"
+  },
+  "keywords": [],
+  "author": "PT. Reka Multy Solution",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

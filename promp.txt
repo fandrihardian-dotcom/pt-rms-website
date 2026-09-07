@@ -1,0 +1,15 @@
+buat website company profile,
+PT. REKA MULTY SOLUTION
+Alamat: Perum Puri Mutiara Indah, Jl. Hiu Raya, Blok D-A/02,
+RT 006 RW 007, Karangraharja - Cikarang Utara, Bekasi.
+telp. +6281291048787
+mail : adm.rekamultysolution@gmail.com
+
+framwork, tailwindcss atau yang lain
+
+tampilan navbar : home layanan(dropdown) produk contack
+layanan : 1. treading mesin & sparepart
+          2. jasa cnc machining     
+          3. repair & maintenance
+          4. fabrikasi & manufacthuring
+          5. engineering & konsultan   
